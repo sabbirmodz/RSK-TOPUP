@@ -1,7 +1,6 @@
 {
   "logo": "logo-1796820798081.jpg",
   "ffBanner": null,
-  "ffPackages": null,
   "banners": null,
   "quick": [
     {
@@ -16,5 +15,10 @@
       "label": "YouTube",
       "url": "https://www.youtube.com/@SabbirXModder"
     }
-  ]
+  ],
+  "images": null,
+  "prod": null,
+  "texts": {
+    "hours": "সকাল ৮টা থেকে রাত ১০টা"
+  }
 }
