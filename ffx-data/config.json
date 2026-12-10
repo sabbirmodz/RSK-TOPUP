@@ -20,7 +20,9 @@
       "url": "https://www.youtube.com/@SabbirXModder"
     }
   ],
-  "images": null,
+  "images": {
+    "pop": "img-pop-1796882637377.png"
+  },
   "prod": null,
   "texts": {
     "siteName": "RSK TOPUP",
